@@ -1,0 +1,12 @@
+a = 42
+b = 3.14159
+c = "Hello, Python!"
+d = True
+e = [1, 2, 3]
+f = (4, 5, 6)
+g = {"name": "Alice", "age": 30}
+h = {7, 8, 9}
+i = None
+
+for value in (a, b, c, d, e, f, g, h, i):
+    print(value, "->", type(value))
